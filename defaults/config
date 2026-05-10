@@ -1,0 +1,35 @@
+#
+# Playground+ Configuration File - defaults seeded into work/src/configure/.config
+# by auto-setup.sh, used by Configure as prompt defaults. Edit this to change the
+# feature flags chosen during non-interactive setup.
+#
+# Format: KEY=y enables a feature; KEY=n disables it.
+#
+
+#
+# Additional code options
+#
+INTERCOM=y
+ANTICRASH=y
+MAX_CRASH=3
+AUTOSHUTDOWN=y
+ROBOTS=y
+INTELLIBOTS=n
+LAST=y
+LAST_SHOW=20
+COMMAND_STATS=y
+NEWPAGER=y
+SEAMLESS_REBOOT=y
+COM_MATCH=y
+IDENT=y
+SUH_NUM=20
+NEW_RES_CODE=y
+ALLOW_MULTIS=y
+HC_CHANNEL=y
+NEW_RECONNECT=y
+
+#
+# Timing options
+#
+NEWS_TIMEOUT=1814400
+MAIL_TIMEOUT=1814400
